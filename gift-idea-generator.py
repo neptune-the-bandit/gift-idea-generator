@@ -1,10 +1,16 @@
-gender = "Boy" #input('Birthday Boy or Birthday Girl: ')
+while True:
+    gender = input('Birthday Boy or Birthday Girl: ')
+    if "boy" in gender.lower() or "girl" in gender.lower():
+        break
+    else:
+        print("Please enter a valid input!!!")
+        continue
 interest = input('What is their current interest: ')
 age = "18" #input('What is their age: ')
 budget = (input('What is your budget (low, mid, expensive): '))
 
 
-sports_low_boy = "Footbal Jersey"
+sports_low = "Footbal Jersey"
 sports_low_girl = "Sports fluffies"
 sports_mid = "Favourite Sport Local Event Tickets"
 sports_mid_girl = "Custom Yoga Mat"
@@ -23,49 +29,90 @@ cars_mid_girl = "Car Brand Cofee Mug"
 cars_expensive = "Sports Car Test Drive"
 cars_expensive_girl = "World Endurance Racing Event tickets"
 computer_games_low = "Playstation or Steam Gift Card"
-computer_games_low_girl = ""
+computer_games_low_girl = "Minecraft Gift Card"
 computer_games_mid = "New Gaming Mouse - Never enough of those!"
-computer_games_mid_girl = ""
+computer_games_mid_girl = "Favorite game-themed winter hoodie"
 computer_games_expensive = "Favoruite Game Collectors Edition Figurine"
-computer_games_expensive_girl = ""
+computer_games_expensive_girl = "Custom Console controller"
 
 def sports():
-    if interest == "sports" and budget == 'low':    
-        print(f'An idea for your preferences: {sports_low_boy}')
-    elif interest == "sports" and budget == "mid":
+    if interest.lower() == "sports" and budget.lower() == 'low':
+        print(f'An idea for your preferences: {sports_low}')
+    elif interest.lower() == "sports" and budget.lower() == "mid":
         print(f'An idea for your preferences: {sports_mid}')
-    elif interest == "sports" and budget == "expensive":
+    elif interest.lower() == "sports" and budget.lower() == "expensive":
         print(f'An idea for your preferences: {sports_expensive}')
 
+def sportsGirl():
+    if interest.lower() == "sports" and budget.lower() == 'low':
+        print(f'An idea for your preferences: {sports_low_girl}')
+    elif interest.lower() == "sports" and budget.lower() == "mid":
+        print(f'An idea for your preferences: {sports_mid_girl}')
+    elif interest.lower() == "sports" and budget.lower() == "expensive":
+        print(f'An idea for your preferences: {sports_expensive_girl}')
+
 def books():
-    if interest == "books" and budget == 'low':    
+    if interest.lower() == "books" and budget.lower() == 'low':
         print(f'An idea for your preferences: {books_low}')
-    elif interest == "books" and budget == "mid":
+    elif interest.lower() == "books" and budget.lower() == "mid":
         print(f'An idea for your preferences: {books_mid}')
-    elif interest == "books" and budget == "expensive":
+    elif interest.lower() == "books" and budget.lower() == "expensive":
         print(f'An idea for your preferences: {books_expensive}')
 
+
+def booksGirl():
+    if interest.lower() == "books" and budget.lower() == 'low':
+        print(f'An idea for your preferences: {books_low_girl}')
+    elif interest.lower() == "books" and budget.lower() == "mid":
+        print(f'An idea for your preferences: {books_mid_girl}')
+    elif interest.lower() == "books" and budget.lower() == "expensive":
+        print(f'An idea for your preferences: {books_expensive_girl}')
+
 def cars():
-    if interest == "cars" and budget == 'low':    
+    if interest.lower() == "cars" and budget.lower() == 'low':  
         print(f'An idea for your preferences: {cars_low}')
-    elif interest == "cars" and budget == "mid":
+    elif interest.lower() == "cars" and budget.lower() == "mid":
         print(f'An idea for your preferences: {cars_mid}')
-    elif interest == "cars" and budget == "expensive":
+    elif interest.lower() == "cars" and budget.lower() == "expensive":
         print(f'An idea for your preferences: {cars_expensive}')
 
+def carsGirl():
+    if interest.lower() == "cars" and budget.lower() == 'low':  
+        print(f'An idea for your preferences: {cars_low_girl}')
+    elif interest.lower() == "cars" and budget.lower() == "mid":
+        print(f'An idea for your preferences: {cars_mid_girl}')
+    elif interest.lower() == "cars" and budget.lower() == "expensive":
+        print(f'An idea for your preferences: {cars_expensive_girl}')
+
 def games():
-    if interest == "games" and budget == 'low':    
+    if interest.lower() == "games" and budget.lower() == 'low':   
         print(f'An idea for your preferences: {computer_games_low}')
-    elif interest == "games" and budget == "mid":
+    elif interest.lower() == "games" and budget.lower() == "mid":
         print(f'An idea for your preferences: {computer_games_mid}')
-    elif interest == "games" and budget == "expensive":
+    elif interest.lower() == "games" and budget.lower() == "expensive":
         print(f'An idea for your preferences: {computer_games_expensive}')
 
-if interest == "sports":
+def gamesGirl():
+    if interest.lower() == "games" and budget.lower() == 'low':   
+        print(f'An idea for your preferences: {computer_games_low_girl}')
+    elif interest.lower() == "games" and budget.lower() == "mid":
+        print(f'An idea for your preferences: {computer_games_mid_girl}')
+    elif interest.lower() == "games" and budget.lower() == "expensive":
+        print(f'An idea for your preferences: {computer_games_expensive_girl}')
+
+if interest.lower() == "sports" and "girl" in gender.lower():
+    sportsGirl()
+elif interest.lower() == "sports" and "boy" in gender.lower():
     sports()
-elif interest == "books":
+elif interest.lower() == "books" and "girl" in gender.lower():
+    booksGirl()
+elif interest.lower() == "books" and "boy" in gender.lower():
     books()
-elif interest == "cars":
+elif interest.lower() == "cars" and "girl" in gender.lower():
+    carsGirl()
+elif interest.lower() == "cars" and "boy" in gender.lower():
     cars()
-elif interest == "games":
+elif interest.lower() == "games" and "girl" in gender.lower():
+    gamesGirl()
+else:
     games()
