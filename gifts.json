@@ -1,0 +1,428 @@
+
+[
+  {
+    "name": "Mini Football",
+    "interests": ["sports", "football", "outdoors"],
+    "min_age": 3,
+    "max_age": 8,
+    "price": 12
+  },
+  {
+    "name": "Football Jersey",
+    "interests": ["sports", "football"],
+    "min_age": 8,
+    "max_age": 99,
+    "price": 35
+  },
+  {
+    "name": "Basketball Hoop",
+    "interests": ["sports", "basketball", "outdoors"],
+    "min_age": 6,
+    "max_age": 16,
+    "price": 40
+  },
+  {
+    "name": "Yoga Mat",
+    "interests": ["sports", "fitness", "yoga"],
+    "min_age": 12,
+    "max_age": 99,
+    "price": 30
+  },
+  {
+    "name": "Sports Water Bottle",
+    "interests": ["sports", "fitness", "outdoors"],
+    "min_age": 6,
+    "max_age": 99,
+    "price": 15
+  },
+  {
+    "name": "Favorite Team Merchandise",
+    "interests": ["sports", "football", "basketball"],
+    "min_age": 8,
+    "max_age": 99,
+    "price": 35
+  },
+  {
+    "name": "Fitness Tracker",
+    "interests": ["sports", "fitness", "technology"],
+    "min_age": 13,
+    "max_age": 99,
+    "price": 85
+  },
+  {
+    "name": "Sporting Event Tickets",
+    "interests": ["sports", "football", "basketball"],
+    "min_age": 12,
+    "max_age": 99,
+    "price": 70
+  },
+  {
+    "name": "Massage Gun",
+    "interests": ["sports", "fitness", "wellness"],
+    "min_age": 18,
+    "max_age": 99,
+    "price": 75
+  },
+  {
+    "name": "Personal Training Session",
+    "interests": ["sports", "fitness", "wellness"],
+    "min_age": 18,
+    "max_age": 99,
+    "price": 60
+  },
+
+  {
+    "name": "Illustrated Picture Book",
+    "interests": ["books", "reading", "stories"],
+    "min_age": 1,
+    "max_age": 5,
+    "price": 12
+  },
+  {
+    "name": "Children's Adventure Book",
+    "interests": ["books", "reading", "adventure"],
+    "min_age": 6,
+    "max_age": 12,
+    "price": 15
+  },
+  {
+    "name": "Young Adult Fantasy Novel",
+    "interests": ["books", "reading", "fantasy"],
+    "min_age": 12,
+    "max_age": 18,
+    "price": 16
+  },
+  {
+    "name": "Bestseller Novel",
+    "interests": ["books", "reading", "fiction"],
+    "min_age": 18,
+    "max_age": 99,
+    "price": 18
+  },
+  {
+    "name": "Personalized Bookmark",
+    "interests": ["books", "reading"],
+    "min_age": 8,
+    "max_age": 99,
+    "price": 10
+  },
+  {
+    "name": "Reading Light",
+    "interests": ["books", "reading", "technology"],
+    "min_age": 10,
+    "max_age": 99,
+    "price": 15
+  },
+  {
+    "name": "Complete Book Series",
+    "interests": ["books", "reading", "fiction"],
+    "min_age": 12,
+    "max_age": 99,
+    "price": 45
+  },
+  {
+    "name": "Book Subscription Box",
+    "interests": ["books", "reading"],
+    "min_age": 16,
+    "max_age": 99,
+    "price": 35
+  },
+  {
+    "name": "Collector's Edition Book",
+    "interests": ["books", "reading", "collecting"],
+    "min_age": 16,
+    "max_age": 99,
+    "price": 95
+  },
+  {
+    "name": "E-reader",
+    "interests": ["books", "reading", "technology"],
+    "min_age": 12,
+    "max_age": 99,
+    "price": 130
+  },
+
+  {
+    "name": "Gaming-themed Keychain",
+    "interests": ["games", "gaming", "collecting"],
+    "min_age": 8,
+    "max_age": 99,
+    "price": 10
+  },
+  {
+    "name": "Video Game Gift Card",
+    "interests": ["games", "gaming", "technology"],
+    "min_age": 10,
+    "max_age": 99,
+    "price": 20
+  },
+  {
+    "name": "Gaming Mousepad",
+    "interests": ["games", "gaming", "technology"],
+    "min_age": 10,
+    "max_age": 99,
+    "price": 15
+  },
+  {
+    "name": "Gaming Headset",
+    "interests": ["games", "gaming", "technology"],
+    "min_age": 12,
+    "max_age": 99,
+    "price": 45
+  },
+  {
+    "name": "Gaming Mouse",
+    "interests": ["games", "gaming", "technology"],
+    "min_age": 12,
+    "max_age": 99,
+    "price": 40
+  },
+  {
+    "name": "Game-themed Hoodie",
+    "interests": ["games", "gaming", "fashion"],
+    "min_age": 10,
+    "max_age": 99,
+    "price": 35
+  },
+  {
+    "name": "Mechanical Keyboard",
+    "interests": ["games", "gaming", "technology"],
+    "min_age": 12,
+    "max_age": 99,
+    "price": 85
+  },
+  {
+    "name": "Custom Console Controller",
+    "interests": ["games", "gaming", "technology"],
+    "min_age": 12,
+    "max_age": 99,
+    "price": 90
+  },
+  {
+    "name": "Collector's Edition Game",
+    "interests": ["games", "gaming", "collecting"],
+    "min_age": 16,
+    "max_age": 99,
+    "price": 100
+  },
+  {
+    "name": "VR Headset",
+    "interests": ["games", "gaming", "technology"],
+    "min_age": 13,
+    "max_age": 99,
+    "price": 300
+  },
+
+  {
+    "name": "Toy Car",
+    "interests": ["cars", "toys"],
+    "min_age": 3,
+    "max_age": 8,
+    "price": 12
+  },
+  {
+    "name": "Car-themed Poster",
+    "interests": ["cars", "motorsport", "art"],
+    "min_age": 8,
+    "max_age": 99,
+    "price": 15
+  },
+  {
+    "name": "Car Brand Keychain",
+    "interests": ["cars", "motorsport"],
+    "min_age": 12,
+    "max_age": 99,
+    "price": 10
+  },
+  {
+    "name": "Model Car Building Kit",
+    "interests": ["cars", "building", "collecting"],
+    "min_age": 10,
+    "max_age": 99,
+    "price": 35
+  },
+  {
+    "name": "Car Detailing Kit",
+    "interests": ["cars", "car care"],
+    "min_age": 18,
+    "max_age": 99,
+    "price": 40
+  },
+  {
+    "name": "Motorsport-themed Clothing",
+    "interests": ["cars", "motorsport", "fashion"],
+    "min_age": 12,
+    "max_age": 99,
+    "price": 35
+  },
+  {
+    "name": "Car Show Tickets",
+    "interests": ["cars", "motorsport", "events"],
+    "min_age": 12,
+    "max_age": 99,
+    "price": 35
+  },
+  {
+    "name": "Racing Simulator Accessories",
+    "interests": ["cars", "motorsport", "gaming"],
+    "min_age": 14,
+    "max_age": 99,
+    "price": 100
+  },
+  {
+    "name": "Sports Car Driving Experience",
+    "interests": ["cars", "motorsport", "adventure"],
+    "min_age": 18,
+    "max_age": 99,
+    "price": 150
+  },
+  {
+    "name": "Motorsport Race Tickets",
+    "interests": ["cars", "motorsport", "events"],
+    "min_age": 12,
+    "max_age": 99,
+    "price": 120
+  },
+
+  {
+    "name": "Coloring Book",
+    "interests": ["arts", "art", "drawing"],
+    "min_age": 3,
+    "max_age": 99,
+    "price": 10
+  },
+  {
+    "name": "Drawing Pencils Set",
+    "interests": ["arts", "art", "drawing"],
+    "min_age": 6,
+    "max_age": 99,
+    "price": 15
+  },
+  {
+    "name": "Modeling Clay Kit",
+    "interests": ["arts", "art", "crafts"],
+    "min_age": 3,
+    "max_age": 10,
+    "price": 15
+  },
+  {
+    "name": "DIY Jewelry-making Kit",
+    "interests": ["arts", "art", "crafts", "jewelry"],
+    "min_age": 8,
+    "max_age": 99,
+    "price": 30
+  },
+  {
+    "name": "Watercolor Painting Set",
+    "interests": ["arts", "art", "painting"],
+    "min_age": 8,
+    "max_age": 99,
+    "price": 35
+  },
+  {
+    "name": "LEGO Creative Building Set",
+    "interests": ["arts", "building", "toys"],
+    "min_age": 6,
+    "max_age": 99,
+    "price": 45
+  },
+  {
+    "name": "Professional Sketching Set",
+    "interests": ["arts", "art", "drawing"],
+    "min_age": 14,
+    "max_age": 99,
+    "price": 40
+  },
+  {
+    "name": "Pottery Workshop",
+    "interests": ["arts", "art", "crafts", "pottery"],
+    "min_age": 12,
+    "max_age": 99,
+    "price": 65
+  },
+  {
+    "name": "Digital Drawing Tablet",
+    "interests": ["arts", "art", "drawing", "technology"],
+    "min_age": 14,
+    "max_age": 99,
+    "price": 120
+  },
+  {
+    "name": "Art Classes Package",
+    "interests": ["arts", "art", "painting"],
+    "min_age": 8,
+    "max_age": 99,
+    "price": 85
+  },
+
+  {
+    "name": "Nature Exploration Kit",
+    "interests": ["outdoors", "nature", "science"],
+    "min_age": 5,
+    "max_age": 12,
+    "price": 15
+  },
+  {
+    "name": "Frisbee",
+    "interests": ["outdoors", "sports", "games"],
+    "min_age": 5,
+    "max_age": 99,
+    "price": 12
+  },
+  {
+    "name": "Camping Flashlight",
+    "interests": ["outdoors", "camping", "hiking"],
+    "min_age": 8,
+    "max_age": 99,
+    "price": 15
+  },
+  {
+    "name": "Insulated Water Bottle",
+    "interests": ["outdoors", "camping", "hiking"],
+    "min_age": 8,
+    "max_age": 99,
+    "price": 30
+  },
+  {
+    "name": "Hiking Backpack",
+    "interests": ["outdoors", "hiking", "travel"],
+    "min_age": 12,
+    "max_age": 99,
+    "price": 45
+  },
+  {
+    "name": "Binoculars",
+    "interests": ["outdoors", "nature", "birdwatching"],
+    "min_age": 8,
+    "max_age": 99,
+    "price": 40
+  },
+  {
+    "name": "Camping Hammock",
+    "interests": ["outdoors", "camping", "hiking"],
+    "min_age": 14,
+    "max_age": 99,
+    "price": 40
+  },
+  {
+    "name": "Hiking Boots",
+    "interests": ["outdoors", "hiking", "travel"],
+    "min_age": 12,
+    "max_age": 99,
+    "price": 100
+  },
+  {
+    "name": "Camping Tent",
+    "interests": ["outdoors", "camping", "travel"],
+    "min_age": 12,
+    "max_age": 99,
+    "price": 120
+  },
+  {
+    "name": "Guided Outdoor Adventure",
+    "interests": ["outdoors", "adventure", "hiking"],
+    "min_age": 12,
+    "max_age": 99,
+    "price": 100
+  }
+]
