@@ -1,118 +1,77 @@
+import json
+import re
+
+# Import and load the JSON list and assign its contents to variable gifts
+with open("gifts.json", "r") as file:
+    gifts = json.load(file)
+
+gifts_to_append = []
+for gift in gifts:
+    for interest in gift["interests"]:
+        gifts_to_append.append(interest)
+        
+unique_gifts_setup = set(gifts_to_append)
+unique_gifts_actual = ", ".join(unique_gifts_setup)
+#print(unique_gifts_actual)
+
+
+
+        
+# Input collection
+interests_error = "Please choose one of the available interests in our repository: "
+
 while True:
-    gender = input('Birthday Boy or Birthday Girl: ')
-    if "boy" in gender.lower() or "girl" in gender.lower():
-        break
+    interest = input('What is their current interest: ')
+    found = interest.lower() in unique_gifts_actual
+    if found == False:
+        print(f"{interests_error} {unique_gifts_actual}")
     else:
-        print("Please enter a valid input!!!")
+        break
+
+
+#lines_one = 1
+#skip_initial_comma_one = 0
+#while skip_initial_comma_one <= lines_one:
+#    interest = input('What is their current interest: ')
+ #   for gift in gifts:
+  #      found = interest.lower() in gift["interests"]
+   #     if found == False:
+    #        if skip_initial_comma_one > 0:
+     #           interests_error += ", "
+      #      interests_error += str(gift['interests'])
+       #     print(interests_error)
+       # else:
+        #    skip_initial_comma_one += 1
+
+age = int(input('What is their age: '))
+while True:
+    try:
+        budget = float(input('What is your budget: '))
+    except ValueError:
+        print('Please type in a valid amount!')
         continue
-interest = input('What is their current interest: ')
-age = "18" #input('What is their age: ')
-budget = (input('What is your budget (low, mid, expensive): '))
+    else:
+        break
 
 
-sports_low = "Footbal Jersey"
-sports_low_girl = "Sports fluffies"
-sports_mid = "Favourite Sport Local Event Tickets"
-sports_mid_girl = "Custom Yoga Mat"
-sports_expensive = "Online-sold Sports Legend-signed item"
-sports_expensive_girl = "Deep Tissue Massage Gun for Athletes"
-books_low = "A book from the current New York Times' Best Sellers List"
-books_low_girl = "Sarah J. Mass Newest Release"
-books_mid = "Favorite Book Series Complete Collection"
-books_mid_girl = "A Court of Thorns and Roses Complete Collection"
-books_expensive = "Favoruite Book Collectors Edition"
-books_expensive_girl = "The Folio Society Limited Edition"
-cars_low = "A custom-made car printable"
-cars_low_girl = "Car key chain"
-cars_mid = "Car Expo Tickets"
-cars_mid_girl = "Car Brand Cofee Mug"
-cars_expensive = "Sports Car Test Drive"
-cars_expensive_girl = "World Endurance Racing Event tickets"
-computer_games_low = "Playstation or Steam Gift Card"
-computer_games_low_girl = "Minecraft Gift Card"
-computer_games_mid = "New Gaming Mouse - Never enough of those!"
-computer_games_mid_girl = "Favorite game-themed winter hoodie"
-computer_games_expensive = "Favoruite Game Collectors Edition Figurine"
-computer_games_expensive_girl = "Custom Console controller"
 
-def sports():
-    if interest.lower() == "sports" and budget.lower() == 'low':
-        print(f'An idea for your preferences: {sports_low}')
-    elif interest.lower() == "sports" and budget.lower() == "mid":
-        print(f'An idea for your preferences: {sports_mid}')
-    elif interest.lower() == "sports" and budget.lower() == "expensive":
-        print(f'An idea for your preferences: {sports_expensive}')
+# Variable result compiles the final output to be printed.
+# Lines and skip_initial_coma variables are needed to solve the issue with adding a comma before the first if statement result is printed.
+result = "Some ideas for your gift: "
+lines = 1
+skip_initial_comma = 0
+while skip_initial_comma <= lines:
 
-def sportsGirl():
-    if interest.lower() == "sports" and budget.lower() == 'low':
-        print(f'An idea for your preferences: {sports_low_girl}')
-    elif interest.lower() == "sports" and budget.lower() == "mid":
-        print(f'An idea for your preferences: {sports_mid_girl}')
-    elif interest.lower() == "sports" and budget.lower() == "expensive":
-        print(f'An idea for your preferences: {sports_expensive_girl}')
-
-def books():
-    if interest.lower() == "books" and budget.lower() == 'low':
-        print(f'An idea for your preferences: {books_low}')
-    elif interest.lower() == "books" and budget.lower() == "mid":
-        print(f'An idea for your preferences: {books_mid}')
-    elif interest.lower() == "books" and budget.lower() == "expensive":
-        print(f'An idea for your preferences: {books_expensive}')
+    # Here is the actual filtering through the gifts via for loop and if statement.
+    # Variable "result" is fed with each entry from the gifts.json that matches the conditions of the if statement.
+    # Comma is added only if the skip_initial_coma variable is more than 0, which is not the case only for the first iteration.
+    for gift in gifts:
+        if gift["price"] <= budget and gift["max_age"] >= age >= gift["min_age"] and interest.lower() in gift["interests"]:
+            if skip_initial_comma > 0:
+                result += ", "                
+            result += gift["name"]                       
+            skip_initial_comma += 1
+print(result)
 
 
-def booksGirl():
-    if interest.lower() == "books" and budget.lower() == 'low':
-        print(f'An idea for your preferences: {books_low_girl}')
-    elif interest.lower() == "books" and budget.lower() == "mid":
-        print(f'An idea for your preferences: {books_mid_girl}')
-    elif interest.lower() == "books" and budget.lower() == "expensive":
-        print(f'An idea for your preferences: {books_expensive_girl}')
 
-def cars():
-    if interest.lower() == "cars" and budget.lower() == 'low':  
-        print(f'An idea for your preferences: {cars_low}')
-    elif interest.lower() == "cars" and budget.lower() == "mid":
-        print(f'An idea for your preferences: {cars_mid}')
-    elif interest.lower() == "cars" and budget.lower() == "expensive":
-        print(f'An idea for your preferences: {cars_expensive}')
-
-def carsGirl():
-    if interest.lower() == "cars" and budget.lower() == 'low':  
-        print(f'An idea for your preferences: {cars_low_girl}')
-    elif interest.lower() == "cars" and budget.lower() == "mid":
-        print(f'An idea for your preferences: {cars_mid_girl}')
-    elif interest.lower() == "cars" and budget.lower() == "expensive":
-        print(f'An idea for your preferences: {cars_expensive_girl}')
-
-def games():
-    if interest.lower() == "games" and budget.lower() == 'low':   
-        print(f'An idea for your preferences: {computer_games_low}')
-    elif interest.lower() == "games" and budget.lower() == "mid":
-        print(f'An idea for your preferences: {computer_games_mid}')
-    elif interest.lower() == "games" and budget.lower() == "expensive":
-        print(f'An idea for your preferences: {computer_games_expensive}')
-
-def gamesGirl():
-    if interest.lower() == "games" and budget.lower() == 'low':   
-        print(f'An idea for your preferences: {computer_games_low_girl}')
-    elif interest.lower() == "games" and budget.lower() == "mid":
-        print(f'An idea for your preferences: {computer_games_mid_girl}')
-    elif interest.lower() == "games" and budget.lower() == "expensive":
-        print(f'An idea for your preferences: {computer_games_expensive_girl}')
-
-if interest.lower() == "sports" and "girl" in gender.lower():
-    sportsGirl()
-elif interest.lower() == "sports" and "boy" in gender.lower():
-    sports()
-elif interest.lower() == "books" and "girl" in gender.lower():
-    booksGirl()
-elif interest.lower() == "books" and "boy" in gender.lower():
-    books()
-elif interest.lower() == "cars" and "girl" in gender.lower():
-    carsGirl()
-elif interest.lower() == "cars" and "boy" in gender.lower():
-    cars()
-elif interest.lower() == "games" and "girl" in gender.lower():
-    gamesGirl()
-else:
-    games()
