@@ -5,21 +5,22 @@ import re
 with open("gifts.json", "r") as file:
     gifts = json.load(file)
 
+# This goes through all the interests in the list and appends them to a big list called gifts_to_append
+# After that converts the list to set and removes the special symbols with .join
 gifts_to_append = []
 for gift in gifts:
     for interest in gift["interests"]:
         gifts_to_append.append(interest)
-        
+# Convert the list to a set - remove the duplicates    
 unique_gifts_setup = set(gifts_to_append)
+# Remove the special symbols and only leave in the commas
 unique_gifts_actual = ", ".join(unique_gifts_setup)
-#print(unique_gifts_actual)
 
+      
+# Input collection start
 
-
-        
-# Input collection
+# This particular bit makes sure the user chooses a valid interest category by comparing the user input to the list of active categories in gifts.json
 interests_error = "Please choose one of the available interests in our repository: "
-
 while True:
     interest = input('What is their current interest: ')
     found = interest.lower() in unique_gifts_actual
@@ -28,20 +29,6 @@ while True:
     else:
         break
 
-
-#lines_one = 1
-#skip_initial_comma_one = 0
-#while skip_initial_comma_one <= lines_one:
-#    interest = input('What is their current interest: ')
- #   for gift in gifts:
-  #      found = interest.lower() in gift["interests"]
-   #     if found == False:
-    #        if skip_initial_comma_one > 0:
-     #           interests_error += ", "
-      #      interests_error += str(gift['interests'])
-       #     print(interests_error)
-       # else:
-        #    skip_initial_comma_one += 1
 
 age = int(input('What is their age: '))
 while True:
@@ -52,7 +39,6 @@ while True:
         continue
     else:
         break
-
 
 
 # Variable result compiles the final output to be printed.
