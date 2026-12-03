@@ -1,5 +1,4 @@
 import json
-import re
 
 # Import and load the JSON list and assign its contents to variable gifts
 with open("gifts.json", "r") as file:
