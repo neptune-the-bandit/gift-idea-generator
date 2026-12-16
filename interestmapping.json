@@ -1,0 +1,276 @@
+[
+  {
+    "1a": [
+      "gaming",
+      "games"
+    ],
+    "1b": [
+      "books",
+      "reading",
+      "stories"
+    ],
+    "1c": [
+      "sports",
+      "fitness"
+    ],
+    "1d": [
+      "outdoors",
+      "nature"
+    ],
+    "1e": [
+      "art",
+      "arts",
+      "crafts",
+      "drawing",
+      "painting",
+      "building"
+    ],
+    "1f": [
+      "technology",
+      "science"
+    ],
+    "1g": [
+      "travel",
+      "events",
+      "adventure"
+    ],
+    "1h": [
+      "cars",
+      "motorsport",
+      "car care"
+    ],
+    "1i": [
+      "fashion",
+      "jewelry"
+    ]
+  },
+  {
+    "2a": [
+      "books",
+      "reading",
+      "games",
+      "gaming"
+    ],
+    "2b": [
+      "outdoors",
+      "hiking",
+      "camping",
+      "adventure",
+      "travel"
+    ],
+    "2c": [
+      "sports",
+      "football",
+      "basketball"
+    ],
+    "2d": [
+      "art",
+      "arts",
+      "crafts",
+      "building"
+    ],
+    "2e": [
+      "events"
+    ],
+    "2f": [
+      "yoga",
+      "wellness",
+      "fitness"
+    ],
+    "2g": [
+      "cars",
+      "motorsport",
+      "car care",
+      "events"
+    ],
+    "2h": [
+      "fashion",
+      "jewelry"
+    ]
+  },
+  {
+    "3a": [
+      "art",
+      "arts",
+      "painting",
+      "drawing",
+      "pottery"
+    ],
+    "3b": [
+      "camping",
+      "hiking",
+      "outdoors",
+      "nature",
+      "adventure"
+    ],
+    "3c": [
+      "sports",
+      "fitness",
+      "yoga"
+    ],
+    "3d": [
+      "building",
+      "crafts",
+      "arts"
+    ],
+    "3e": [
+      "gaming",
+      "games"
+    ],
+    "3f": [
+      "science",
+      "technology"
+    ],
+    "3g": [
+      "cars",
+      "motorsport",
+      "events"
+    ],
+    "3h": [
+      "jewelry",
+      "fashion",
+      "crafts"
+    ],
+    "3i": [
+      "birdwatching",
+      "nature",
+      "outdoors"
+    ],
+    "3j": [
+      "travel",
+      "adventure"
+    ]
+  },
+  {
+    "4a": [
+      "books",
+      "reading",
+      "fantasy",
+      "fiction",
+      "stories"
+    ],
+    "4b": [
+      "gaming",
+      "games",
+      "technology"
+    ],
+    "4c": [
+      "sports",
+      "football",
+      "basketball",
+      "fitness"
+    ],
+    "4d": [
+      "nature",
+      "outdoors",
+      "camping",
+      "travel",
+      "birdwatching"
+    ],
+    "4e": [
+      "art",
+      "arts",
+      "drawing",
+      "painting",
+      "crafts"
+    ],
+    "4f": [
+      "cars",
+      "motorsport",
+      "car care"
+    ],
+    "4g": [
+      "science",
+      "technology"
+    ],
+    "4h": [
+      "fashion",
+      "jewelry"
+    ],
+    "4i": [
+      "collecting"
+    ]
+  },
+  {
+    "5a": [
+      "books",
+      "reading",
+      "collecting"
+    ],
+    "5b": [
+      "gaming",
+      "games",
+      "technology"
+    ],
+    "5c": [
+      "sports",
+      "fitness"
+    ],
+    "5d": [
+      "camping",
+      "hiking",
+      "outdoors"
+    ],
+    "5e": [
+      "art",
+      "arts",
+      "crafts",
+      "drawing",
+      "painting",
+      "building"
+    ],
+    "5f": [
+      "jewelry",
+      "fashion"
+    ],
+    "5g": [
+      "collecting"
+    ],
+    "5h": [
+      "technology"
+    ],
+    "5i": [
+      "toys",
+      "games",
+      "building"
+    ],
+    "5j": []
+  },
+  {
+    "6a": [],
+    "6b": [
+      "games",
+      "gaming",
+      "toys"
+    ],
+    "6c": [
+      "arts",
+      "art",
+      "crafts",
+      "building"
+    ],
+    "6d": [
+      "events",
+      "adventure",
+      "travel"
+    ],
+    "6e": [],
+    "6f": [
+      "wellness",
+      "yoga"
+    ],
+    "6g": [
+      "collecting"
+    ],
+    "6h": [
+      "fashion",
+      "jewelry"
+    ]
+  },
+  {
+    "7a": [],
+    "7b": [],
+    "7c": [],
+    "7d": []
+  }
+]

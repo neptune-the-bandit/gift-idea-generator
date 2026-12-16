@@ -1,102 +1,102 @@
 [
-    {
-        "sequence": 1,
-        "question": "How does this person usually spend their free time?",
-        "answers": [
-            "Playing video games or board games",
-            "Reading books or enjoying stories",
-            "Playing sports or exercising", 
-            "Spending time outdoors or exploring nature",
-            "Drawing, painting, crafting or building things",
-            "Exploring technology or learning about science",
-            "Traveling, attending events or trying new experiences",
-            "Working on cars or following motorsport",
-            "Shopping, styling outfits or exploring fashion"
-                    ]             
-    },
-    {
-        "sequence": 2,
-        "question": "What would their ideal weekend look like?",
-        "answers": [
-            "Relaxing at home with a book or game",
-            "Hiking, camping or exploring somewhere new",
-            "Playing sports or attending a sporting event",
-            "Working on a creative or DIY project",
-            "Going to a concert, festival or special event",
-            "Enjoying yoga, relaxation or a wellness activity",
-            "Working on a car or attending a motorsport event",
-            "Exploring shops, fashion or accessories"
-        ]                   
-    },
-    {
-        "sequence": 3,
-        "question": "Which activities would they enjoy trying?",
-        "answers": [
-            "Painting, drawing or pottery",
-            "Camping, hiking or a nature adventure",
-            "A new sport, yoga or fitness class",
-            "Building models, LEGO or DIY crafts",
-            "A new video game or board game",
-            "A science experiment or technology workshop",
-            "A racing experience or car-related activity",
-            "Jewelry-making or fashion design",
-            "Wildlife watching or birdwatching",
-            "Visiting a new city or country"
-        ]
-    },
-    {
-        "sequence": 4,
-        "question": "What topics could they talk about for hours?",
-        "answers": [
-            "Books, fantasy worlds and fictional stories",
-            "Video games, gaming equipment and technology",
-            "Sports, football, basketball and fitness",
-            "Nature, wildlife, camping and travel",
-            "Art, drawing, painting and creative projects",
-            "Cars, motorsport and car maintenance",
-            "Science, discoveries and inventions",
-            "Fashion, jewelry and personal style",
-            "Collections, rare objects and special editions"
-        ]
-    },
-    {
-        "sequence": 5,
-        "question": "What kinds of things do they already own or collect?",
-        "answers": [
-            "Books, novels or collector's editions",
-            "Video games, consoles or gaming accessories",
-            "Sports or fitness equipment",
-            "Camping, hiking or outdoor equipment",
-            "Art supplies, crafting tools or building sets",
-            "Jewelry, clothing or fashion accessories",
-            "Model cars, figurines or other collectibles",
-            "Technology, electronics or gadgets",
-            "Toys, puzzles or board games",
-            "Nothing in particular"
-        ]
-    },
-    {
-        "sequence": 6,
-        "question": "What kind of gift would make them happiest?",
-        "answers": [
-            "Something practical they can use regularly",
-            "A game, toy or something entertaining",
-            "Something creative they can make themselves",
-            "An experience, event or memorable adventure",
-            "Something related to their favorite hobby",
-            "Something relaxing or focused on wellness",
-            "A rare item or something collectible",
-            "Something fashionable or personalized"
-        ]
-    },
-    {
-        "sequence": 7,
-        "question": "Would they prefer a familiar hobby or something new?",
-        "answers": [
-            "Something closely related to an existing hobby",
-            "Something new but similar to their interests",
-            "A completely new activity or experience",
-            "Not sure"
-        ]
+  {
+    "sequence": "1st Question",
+    "question": "How does this person usually spend their free time?",
+    "answers": {
+      "1a": "Playing video games or board games",
+      "1b": "Reading books or enjoying stories",
+      "1c": "Playing sports or exercising",
+      "1d": "Spending time outdoors or exploring nature",
+      "1e": "Drawing, painting, crafting or building things",
+      "1f": "Exploring technology or learning about science",
+      "1g": "Traveling, attending events or trying new experiences",
+      "1h": "Working on cars or following motorsport",
+      "1i": "Shopping, styling outfits or exploring fashion"
     }
+  },
+  {
+    "sequence": "2nd Question",
+    "question": "What would their ideal weekend look like?",
+    "answers": {
+      "2a": "Relaxing at home with a book or game",
+      "2b": "Hiking, camping or exploring somewhere new",
+      "2c": "Playing sports or attending a sporting event",
+      "2d": "Working on a creative or DIY project",
+      "2e": "Going to a concert, festival or special event",
+      "2f": "Enjoying yoga, relaxation or a wellness activity",
+      "2g": "Working on a car or attending a motorsport event",
+      "2h": "Exploring shops, fashion or accessories"
+    }
+  },
+  {
+    "sequence": "3rd Question",
+    "question": "Which activities would they enjoy trying?",
+    "answers": {
+      "3a": "Painting, drawing or pottery",
+      "3b": "Camping, hiking or a nature adventure",
+      "3c": "A new sport, yoga or fitness class",
+      "3d": "Building models, LEGO or DIY crafts",
+      "3e": "A new video game or board game",
+      "3f": "A science experiment or technology workshop",
+      "3g": "A racing experience or car-related activity",
+      "3h": "Jewelry-making or fashion design",
+      "3i": "Wildlife watching or birdwatching",
+      "3j": "Visiting a new city or country"
+    }
+  },
+  {
+    "sequence": "4th Question",
+    "question": "What topics could they talk about for hours?",
+    "answers": {
+      "4a": "Books, fantasy worlds and fictional stories",
+      "4b": "Video games, gaming equipment and technology",
+      "4c": "Sports, football, basketball and fitness",
+      "4d": "Nature, wildlife, camping and travel",
+      "4e": "Art, drawing, painting and creative projects",
+      "4f": "Cars, motorsport and car maintenance",
+      "4g": "Science, discoveries and inventions",
+      "4h": "Fashion, jewelry and personal style",
+      "4i": "Collections, rare objects and special editions"
+    }
+  },
+  {
+    "sequence": "5th Question",
+    "question": "What kinds of things do they already own or collect?",
+    "answers": {
+      "5a": "Books, novels or collector's editions",
+      "5b": "Video games, consoles or gaming accessories",
+      "5c": "Sports or fitness equipment",
+      "5d": "Camping, hiking or outdoor equipment",
+      "5e": "Art supplies, crafting tools or building sets",
+      "5f": "Jewelry, clothing or fashion accessories",
+      "5g": "Model cars, figurines or other collectibles",
+      "5h": "Technology, electronics or gadgets",
+      "5i": "Toys, puzzles or board games",
+      "5j": "Nothing in particular"
+    }
+  },
+  {
+    "sequence": "6th Question",
+    "question": "What kind of gift would make them happiest?",
+    "answers": {
+      "6a": "Something practical they can use regularly",
+      "6b": "A game, toy or something entertaining",
+      "6c": "Something creative they can make themselves",
+      "6d": "An experience, event or memorable adventure",
+      "6e": "Something related to their favorite hobby",
+      "6f": "Something relaxing or focused on wellness",
+      "6g": "A rare item or something collectible",
+      "6h": "Something fashionable or personalized"
+    }
+  },
+  {
+    "sequence": "7th Question",
+    "question": "Would they prefer a familiar hobby or something new?",
+    "answers": {
+      "7a": "Something closely related to an existing hobby",
+      "7b": "Something new but similar to their interests",
+      "7c": "A completely new activity or experience",
+      "7d": "Not sure"
+    }
+  }
 ]
