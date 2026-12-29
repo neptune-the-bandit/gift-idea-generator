@@ -1,4 +1,3 @@
-import json
 from data_loader import questions
 
 def questionnaire():
@@ -12,12 +11,19 @@ def questionnaire():
             print(f'\n{key}) {value}')
             keys.append(key)
         print(f'\nAnswer with: "1a", "2a", "3a" for single choice or "4a, 4b, 4c" for multiple.')
+        valid_response_count = 0
         while True:
             user_response = input(f'\nPlease make your choice: ')
-            print(user_response)
-            if user_response in keys:
+            user_response_split = user_response.split(", ")
+            for response in user_response_split:
+                if response in keys:
+                    valid_response_count += 1
+                elif response not in keys:
+                    print(f"\n!!!")
+                    print(f'!!! {response} is an invalid choice, please try again !!!')
+                    print("!!!")
+                    continue
+            if valid_response_count == len(user_response_split):
                 user_input.append(user_response)
                 break
-            else:
-                print('!!! Please choose a valid response !!!')
     return(user_input)
