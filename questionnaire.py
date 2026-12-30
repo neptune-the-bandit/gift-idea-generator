@@ -11,8 +11,8 @@ def questionnaire():
             print(f'\n{key}) {value}')
             keys.append(key)
         print(f'\nAnswer with: "1a", "2a", "3a" for single choice or "4a, 4b, 4c" for multiple.')
-        valid_response_count = 0
         while True:
+            valid_response_count = 0
             user_response = input(f'\nPlease make your choice: ')
             user_response_split = user_response.split(", ")
             for response in user_response_split:
