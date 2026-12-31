@@ -3,8 +3,7 @@ from data_loader import giftslist, interestmapping
 from questionnaire import questionnaire
 from collections import Counter
 
-if __name__ == "__main__":
-    user_input = questionnaire()
+user_input = questionnaire()
 
 def input_control():
     stop = 0
@@ -14,7 +13,7 @@ def input_control():
         except ValueError:
             print(f'\n!!! Please type in a valid number such as: "50" !!!')
         else:
-            if isinstance(user_budget, float) and user_budget > 0:
+            if user_budget > 0:
                 stop +=1
                 break
     stop = 0
@@ -24,7 +23,7 @@ def input_control():
         except ValueError:
             print('\n !!! Please type in a valid number such as: "30" !!!')
         else:
-            if isinstance(user_age, int) and user_age > 0:
+            if user_age > 0:
                 stop +=1
                 break
     return(user_age, user_budget)
@@ -32,12 +31,12 @@ def input_control():
 def interests():
     interest_score_count = []
     for interest in interestmapping:   
-        for input in user_input:
+        for entry in user_input:
             for key, value in interest.items():
-                if input not in key:
-                    user_input_split = input.split(", ")
+                if entry != key:
+                    user_input_split = entry.split(", ")
                     for response in user_input_split:
-                        if response in key:
+                        if response == key:
                             interest_score_count.append(value)
                 else:
                     interest_score_count.append(value)
@@ -56,7 +55,6 @@ def counting():
             if isinstance(next_hit, str):
                 top_score_final.append(next_hit)
     return(top_score_final)
-counting()
 
 def top_hits():
     best_matched_present_announcer = []
