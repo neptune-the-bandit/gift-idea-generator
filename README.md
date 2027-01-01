@@ -1,4 +1,5 @@
 Gift Idea Generator
+
 A Python command-line application that recommends gift ideas based on a recipient's interests, age, and the buyer's budget. Instead of asking users to name the recipient's interests directly, it uses a seven-question survey to infer interests from their activities, habits, and preferences.
 Project status: Early development / terminal-based prototype. Recommendations come from a local JSON catalog, not live shopping results.
 
